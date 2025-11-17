@@ -129,3 +129,39 @@ img {
     padding: 20px 300px;
     margin-bottom: 30px;
 }
+
+.bottom {
+    background-color: #3882f6;
+    margin: 50px 300px;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    border-radius: 5px;
+    color: white;
+}
+
+
+.bottom-main {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.btn2 {
+    background-color: #3882f6;
+    border-radius: 5px;
+    border: white solid;
+    color: white;
+    width: 100px;
+    padding: 4px;
+    margin-top: 8px;
+}
+
+.footer {
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    font-size: 10px;
+}
